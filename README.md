@@ -54,7 +54,8 @@ In Claude Code:
 /plugin install tinker@tinker
 ```
 
-That gives you `/tinker`. To open the TUI from a terminal as well, also install the `tinker` command:
+That gives you `/tinker`. It launches workers through the `tinker` command, which also opens the TUI
+from a terminal, so install that too:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/mousedown/tinker/main/install.sh | bash

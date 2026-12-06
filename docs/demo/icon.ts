@@ -28,6 +28,6 @@ ${rects.join('\n')}
 `;
 
 await Bun.write('assets/icon.svg', svg);
-const png = Bun.spawnSync(['rsvg-convert', '-w', String(SIZE), '-h', String(SIZE), 'assets/icon.svg', '-o', '.claude-plugin/icon.png']);
+const png = Bun.spawnSync(['rsvg-convert', '-w', String(SIZE), '-h', String(SIZE), 'assets/icon.svg', '-o', 'plugin/.claude-plugin/icon.png']);
 if (png.exitCode !== 0) throw new Error(`rsvg-convert failed: ${png.stderr.toString()}`);
-console.log(`assets/icon.svg, .claude-plugin/icon.png ${SIZE}×${SIZE}`);
+console.log(`assets/icon.svg, plugin/.claude-plugin/icon.png ${SIZE}×${SIZE}`);
