@@ -33,7 +33,7 @@ import { availableUpdate } from './version';
 import { plainTable, screen } from './view';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const LAUNCHER = join(ROOT, 'bin', 'tinker');
+const LAUNCHER = join(ROOT, 'scripts', 'tinker');
 const POLL_MS = 2000;
 const PR_MS = 20000;
 const LIMITS_MS = 30_000;

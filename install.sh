@@ -42,11 +42,11 @@ fi
 # Link the marketplace checkout, not cache/<version>: the cache moves on every update.
 # installLocation already honours CLAUDE_CONFIG_DIR, so no path is guessed here.
 market="$(claude plugin marketplace list --json | jq -r '.[] | select(.name == "tinker") | .installLocation // empty')"
-[ -n "$market" ] && [ -x "$market/bin/tinker" ] || die "Can't find bin/tinker in the tinker marketplace ($market)"
+[ -n "$market" ] && [ -x "$market/scripts/tinker" ] || die "Can't find scripts/tinker in the tinker marketplace ($market)"
 
 mkdir -p "$BIN_DIR"
-ln -sf "$market/bin/tinker" "$BIN_DIR/tinker"
-say "Linked $BIN_DIR/tinker -> $market/bin/tinker"
+ln -sf "$market/scripts/tinker" "$BIN_DIR/tinker"
+say "Linked $BIN_DIR/tinker -> $market/scripts/tinker"
 
 case ":$PATH:" in
   *":$BIN_DIR:"*) ;;

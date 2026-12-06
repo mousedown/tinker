@@ -4,7 +4,7 @@ import { tmpdir } from 'os';
 import { join } from 'path';
 import pkg from '../package.json';
 
-const BIN = join(import.meta.dir, '..', 'bin', 'tinker');
+const BIN = join(import.meta.dir, '..', 'scripts', 'tinker');
 // A PATH without `claude` makes an accidental launch fail instead of starting a real session.
 const run = (...args: string[]) =>
   Bun.spawnSync(['bash', BIN, ...args], { env: { ...process.env, PATH: `/usr/bin:/bin`, TINKER_REPO: import.meta.dir } });

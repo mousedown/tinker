@@ -132,6 +132,10 @@ tinker --version
 merged PRs (`--all` adds closed ones and week-old sessions with no PR). Little Tinker checks for a
 new release once a day; `tinker update` updates at any time.
 
+The command moved from `bin/tinker` to `scripts/tinker` so the plugin can be listed in Claude's
+plugin directory. If `tinker` stops working in a terminal after updating, run the installer again
+to relink it.
+
 Every worker's last message starts with `tinker-status: green | awaiting-approval | ci-failing |
 blocked <reason>` and ends with `TINKER DONE <pr> P0= P1= P2=` or `TINKER PARKED <class> …`, so
 scripts can read the result.
