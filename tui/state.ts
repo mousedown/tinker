@@ -299,7 +299,7 @@ function openPr(r: Row): string | null {
 
 const END = ' Begin your last message with the tinker-status line and end it with the TINKER line, as the worker contract says.';
 
-export const PREPARE_SKILL = join(dirname(fileURLToPath(import.meta.url)), '..', 'skills', 'prepare', 'SKILL.md');
+export const PREPARE_SKILL = join(dirname(fileURLToPath(import.meta.url)), '..', 'plugin', 'skills', 'prepare', 'SKILL.md');
 
 export function preparePrompt(
   r: Row,

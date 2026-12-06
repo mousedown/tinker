@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "tinker",
-      "source": "./",
+      "source": "./plugin",
       "description": "Fix issues individually or in bulk as native background sessions."
     }
   ]
