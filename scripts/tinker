@@ -143,7 +143,7 @@ check_update() {
   printf 'Little Tinker %s is out (you have %s). Update now? [y/N] ' "$latest" "$VERSION"
   read -r answer || answer=""
   if [[ "$answer" =~ ^[Yy] ]]; then
-    update && exec env TINKER_NO_UPDATE_CHECK=1 "$ROOT/bin/tinker" "$@"
+    update && exec env TINKER_NO_UPDATE_CHECK=1 "$ROOT/scripts/tinker" "$@"
   else
     printf '%s\n' "$latest" >"$CACHE_DIR/declined" 2>/dev/null || true
     echo "Skipping $latest. Run 'tinker update' whenever you're ready."

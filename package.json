@@ -5,7 +5,7 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "tinker": "bin/tinker"
+    "tinker": "scripts/tinker"
   },
   "scripts": {
     "tui": "bun tui/main.ts",

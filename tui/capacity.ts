@@ -1,7 +1,7 @@
 /**
  * How many more sessions the machine can take. A session's footprint is its process tree's resident
  * memory: the claude process plus everything it started (builds, test runners, dev servers). The peak
- * each session reaches is kept for a week in ~/.cache/tinker/peaks, which `bin/tinker` reads and
+ * each session reaches is kept for a week in ~/.cache/tinker/peaks, which `scripts/tinker` reads and
  * writes the same way, so the TUI (sampling every couple of seconds) teaches the launcher what a
  * build costs.
  *
